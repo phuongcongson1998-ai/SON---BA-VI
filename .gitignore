@@ -1,0 +1,43 @@
+# ===== Video (quá nặng cho GitHub, giới hạn 100 MB/file) =====
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.m4v
+*.flv
+*.wmv
+
+# ===== Âm thanh: voiceover, nhạc nền =====
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.ogg
+
+# ===== File dự án dựng phim =====
+*.prproj
+*.aep
+*.drp
+*.veg
+
+# ===== Thư mục render / tạm =====
+render/
+renders/
+output/
+out/
+exports/
+node_modules/
+__pycache__/
+.cache/
+tmp/
+
+# ===== Rác hệ thống =====
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ===== Bí mật (API key, mật khẩu) =====
+.env
+.env.*
